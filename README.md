@@ -1,6 +1,6 @@
 # TaskFlowAPI
 
-Mohammed Miliyahe (GDNC2, ENSA Fès)
+Mohammed Miliyahe GDNC2
 Module : Développement d'applications sécurisées avec Python, Pr. Mohammed Airaj
 
 Pour ce projet, j'ai choisi le sujet 1, « API Security Essentials ». J'ai fait une petite API de gestion de tâches (FastAPI + PostgreSQL) où chaque utilisateur gère ses propres tâches. J'y ai mis volontairement 3 failles, je les exploite avec des scripts Python, puis je les corrige.
